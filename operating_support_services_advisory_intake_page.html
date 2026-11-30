@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seven-Year Rolling Tax Planner Advisory | Operating Support Services, LLC</title>
+  <meta name="description" content="Multi-Year Tax & Cash-Flow Analytics Advisory paired with the proprietary Seven-Year Rolling Tax Planner for households and S-Corporation owners." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            emeraldbrand: {
+              700: '#0f766e',
+              800: '#115e59',
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Clean print styling so clients or CPAs can also print/save the page as a 1-2 page summary */
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #0f172a !important; }
+      header { background: #0f172a !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-teal-100 selection:text-teal-900">
+
+  <!-- Top Navigation / Brand Bar -->
+  <header class="bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <a href="https://ossadvisorygroup.com" class="inline-flex items-center gap-2.5 group">
+          <span class="w-8 h-8 rounded-lg bg-teal-700 flex items-center justify-center text-white font-bold text-sm tracking-tight shadow-sm group-hover:bg-teal-600 transition">
+            OSS
+          </span>
+          <div>
+            <span class="block text-base sm:text-lg font-bold tracking-tight text-white">Operating Support Services, LLC</span>
+            <span class="block text-xs text-slate-300">Multi-Year Tax &amp; Cash-Flow Analytics Advisory</span>
+          </div>
+        </a>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300 no-print">
+        <a href="#pillars" class="hover:text-white transition">Capabilities</a>
+        <a href="#packages" class="hover:text-white transition">Advisory Tiers</a>
+        <a href="#process" class="hover:text-white transition">Process</a>
+        <a href="#intake-form" class="inline-flex items-center px-3.5 py-2 rounded-lg bg-teal-700 hover:bg-teal-600 text-white font-medium transition shadow-sm">
+          Request Setup
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 border-t border-slate-800/80">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-teal-300 text-xs font-medium mb-5">
+          <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+          Proprietary Seven-Year Rolling Tax Planner &amp; Advisory
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
+          Turn Multi-Year Tax Uncertainty Into a Clear Seven-Year Roadmap
+        </h1>
+        <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">
+          Most households and S-Corporation owners look at taxes one year at a time—discovering bracket jumps, Medicare IRMAA surcharges, QBI phaseouts, or shareholder basis issues only after December 31 has passed.
+        </p>
+        <p class="mt-4 text-base text-slate-300 leading-relaxed">
+          <strong class="text-white font-semibold">Operating Support Services, LLC</strong> pairs hands-on financial analytics advisory with our proprietary <strong class="text-white font-semibold">Seven-Year Rolling Tax Planner</strong>—giving you a reconciled workspace to model decisions before you commit cash and walk into your CPA's office fully prepared.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 no-print">
+          <a href="#packages" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-semibold text-sm sm:text-base transition shadow-md">
+            View Advisory Packages
+          </a>
+          <a href="#intake-form" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-medium text-sm sm:text-base transition">
+            Start Onboarding Request
+          </a>
+        </div>
+        <div class="mt-6 pt-5 border-t border-slate-800 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-400">
+          <span>Principal Advisor: <strong class="text-slate-200 font-medium">William McDermott</strong></span>
+          <span>Web: <a href="https://ossadvisorygroup.com" class="text-teal-300 hover:underline">ossadvisorygroup.com</a></span>
+          <span>Direct: <a href="mailto:bill@ossadvisorygroup.com" class="text-teal-300 hover:underline">bill@ossadvisorygroup.com</a></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Core Value Pillars -->
+    <section id="pillars" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-wider text-teal-700">What We Model &amp; Prepare</p>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+          Built for Pre-CPA Decision Clarity
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600">
+          We organize your actuals and model forward scenarios across federal, state, payroll, and retirement rules so every lever is quantified before deadlines close.
+        </p>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Pillar 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 text-teal-700 flex items-center justify-center font-bold text-sm mb-4">
+            7-YR
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900">Seven-Year Rolling Horizon</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Track one filed baseline anchor year alongside six forward projection years—so every W-2, K-1, distribution, or retirement decision in Year 1 automatically flows through future brackets, cash balances, and carryforwards.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 text-teal-700 flex items-center justify-center font-bold text-sm mb-4">
+            1120S
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900">S-Corp &amp; Pass-Through Optimization</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Coordinate <span class="font-medium text-slate-800">Form 1120-S</span> and <span class="font-medium text-slate-800">Form 1040</span> with live officer W-2 reasonable-compensation floors (&ge; 30% benchmark visibility), K-1 ordinary business income, IRC &sect;199A QBI deductions, shareholder stock basis (<span class="font-medium text-slate-800">Form 7203</span>), and multi-state apportionment.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 text-teal-700 flex items-center justify-center font-bold text-sm mb-4">
+            IRMAA
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900">Retirement &amp; Medicare Cliff Guardrails</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Stress-test Social Security claiming or suspension timing (Full Retirement Age to age 70), Roth conversion headroom, 401(k) and Defined Benefit Plan funding or wind-downs, and two-year Medicare IRMAA lookback cliffs.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 text-teal-700 flex items-center justify-center font-bold text-sm mb-4">
+            CPA
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900">CPA-Ready Reconciliation &amp; Export Package</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Export clean multi-year PDF summaries, Shadow Tax Return Excel workbooks, and documented <span class="font-medium text-slate-800">"Intentional / CPA Reviewed"</span> decision logs that reduce CPA prep hours and eliminate repetitive questions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Advisory Packages & Pricing -->
+    <section id="packages" class="bg-white border-y border-slate-200 py-14 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-wider text-teal-700">Advisory Packages &amp; Pricing</p>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+              Guided Setup + Ongoing Planner Access
+            </h2>
+            <p class="mt-2 text-sm sm:text-base text-slate-600">
+              Every engagement starts with a hands-on baseline load and live walkthrough so your numbers reconcile to the dollar from Day 1.
+            </p>
+          </div>
+
+          <!-- Billing Cycle Toggle -->
+          <div class="inline-flex items-center p-1 rounded-xl bg-slate-100 border border-slate-200 self-start no-print" role="group" aria-label="Ongoing billing cycle">
+            <button type="button" id="btn-billing-annual" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-slate-900 text-white shadow-sm transition">
+              Annual <span class="ml-1 text-teal-300 font-medium">(2 Mos Free)</span>
+            </button>
+            <button type="button" id="btn-billing-monthly" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:text-slate-900 transition">
+              Monthly
+            </button>
+          </div>
+        </div>
+
+        <!-- 3 Pricing Cards -->
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+          <!-- Tier 1 -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Tier 1</span>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700">1.5 Hrs Onboarding</span>
+              </div>
+              <h3 class="mt-2 text-xl font-bold text-slate-900">Household 1040 &amp; Retirement</h3>
+              <p class="mt-2 text-sm text-slate-600">
+                For W-2 professionals and retirees modeling tax brackets, Social Security timing, Roth conversions, and IRMAA cliffs.
+              </p>
+
+              <div class="mt-6 pt-5 border-t border-slate-200">
+                <div class="flex items-baseline gap-2">
+                  <span class="text-3xl font-bold text-slate-900">$195</span>
+                  <span class="text-xs font-medium text-slate-500">one-time setup &amp; baseline load</span>
+                </div>
+                <p class="mt-1.5 text-sm font-medium text-teal-800" data-price-tier="tier1">
+                  + $290 / yr <span class="text-xs font-normal text-slate-500">(or $29/mo)</span>
+                </p>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Prior-year <strong class="font-medium">Form 1040</strong> baseline load &amp; verification</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>1-hour live setup &amp; seven-year scenario walkthrough</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Hosted planner access &amp; annual federal/state tax-table updates</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>CPA summary PDF exports &amp; async email Q&amp;A</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" data-select-tier="tier1" class="mt-8 w-full py-3 px-4 rounded-xl bg-white hover:bg-slate-900 text-slate-900 hover:text-white border border-slate-300 hover:border-slate-900 font-semibold text-sm transition shadow-sm no-print">
+              Select Tier 1
+            </button>
+          </div>
+
+          <!-- Tier 2 (Most Popular) -->
+          <div class="rounded-2xl border-2 border-teal-700 bg-white p-6 sm:p-7 flex flex-col justify-between shadow-md relative">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider text-teal-700">Tier 2 &bull; Most Popular</span>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200">3.0 Hrs Onboarding</span>
+              </div>
+              <h3 class="mt-2 text-xl font-bold text-slate-900">S-Corp &amp; Pass-Through Owner</h3>
+              <p class="mt-2 text-sm text-slate-600">
+                For single- or two-owner S-Corps coordinating Form 1120-S, officer W-2 payroll, QBI, stock basis, and multi-state filings.
+              </p>
+
+              <div class="mt-6 pt-5 border-t border-slate-200">
+                <div class="flex items-baseline gap-2">
+                  <span class="text-3xl font-bold text-slate-900">$450</span>
+                  <span class="text-xs font-medium text-slate-500">one-time setup &amp; baseline load</span>
+                </div>
+                <p class="mt-1.5 text-sm font-medium text-teal-800" data-price-tier="tier2">
+                  + $590 / yr <span class="text-xs font-normal text-slate-500">(or $59/mo)</span>
+                </p>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Full <strong class="font-medium">Form 1120-S + Form 1040</strong> reconciled baseline load</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>2-hour live modeling session + 1-hour pre-session data prep</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Reasonable comp floor (&ge; 30%), QBI, Form 7203 basis &amp; multi-state tracking</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Shadow Tax Return Excel workbook, CPA summary PDFs &amp; annual updates</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" data-select-tier="tier2" class="mt-8 w-full py-3 px-4 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-semibold text-sm transition shadow-sm no-print">
+              Select Tier 2
+            </button>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Tier 3</span>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700">4.5 Hrs Onboarding</span>
+              </div>
+              <h3 class="mt-2 text-xl font-bold text-slate-900">Defined Benefit &amp; Complex Exit</h3>
+              <p class="mt-2 text-sm text-slate-600">
+                For S-Corp owners managing Defined Benefit Plan wind-downs, multi-state relocations, or multi-year retirement transitions.
+              </p>
+
+              <div class="mt-6 pt-5 border-t border-slate-200">
+                <div class="flex items-baseline gap-2">
+                  <span class="text-3xl font-bold text-slate-900">$675</span>
+                  <span class="text-xs font-medium text-slate-500">one-time setup &amp; baseline load</span>
+                </div>
+                <p class="mt-1.5 text-sm font-medium text-teal-800" data-price-tier="tier3">
+                  + $790 / yr <span class="text-xs font-normal text-slate-500">(or $79/mo)</span>
+                </p>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Everything in <strong class="font-medium">Tier 2</strong> (full 1120-S, 1040, Excel &amp; CPA package)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Defined Benefit Plan actuarial waterfall &amp; termination tracking</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Part-year multi-state residency &amp; apportionment timeline setup</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-teal-700 font-bold mt-0.5">&#10003;</span>
+                  <span>Mid-year pre-CPA &amp; plan-administrator review preparation</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" data-select-tier="tier3" class="mt-8 w-full py-3 px-4 rounded-xl bg-white hover:bg-slate-900 text-slate-900 hover:text-white border border-slate-300 hover:border-slate-900 font-semibold text-sm transition shadow-sm no-print">
+              Select Tier 3
+            </button>
+          </div>
+        </div>
+
+        <!-- Ad-Hoc Advisory Callout -->
+        <div class="mt-6 rounded-2xl bg-slate-50 border border-slate-200 p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <span class="text-sm font-semibold text-slate-900">Ad-Hoc Modeling &amp; Year-End Checkups: $150 / hr</span>
+            <span class="block sm:inline sm:ml-2 text-xs sm:text-sm text-slate-600">
+              Available to existing clients in 30-minute increments for Q4 year-end projections or pre-CPA scenario reviews.
+            </span>
+          </div>
+          <span class="text-xs font-medium text-teal-800 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full self-start sm:self-center shrink-0">
+            Annual plans include 2 months free
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: How an Engagement Works -->
+    <section id="process" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-wider text-teal-700">How an Engagement Works</p>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+          Three Steps From Prior Return to Clear Action Plan
+        </h2>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold">1</span>
+          <h3 class="mt-4 text-base font-bold text-slate-900">Baseline Load &amp; Reconciliation</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Using your most recently filed return(s) and year-to-date actuals, we configure your profile and verify that the engine matches your filed baseline to the dollar.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold">2</span>
+          <h3 class="mt-4 text-base font-bold text-slate-900">Live Scenario Walkthrough</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            In a focused screen-share session, we test your key levers—compensation mix, retirement funding, Social Security timing, and IRMAA headroom—and log your rationale directly in the planner.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold">3</span>
+          <h3 class="mt-4 text-base font-bold text-slate-900">CPA Handoff &amp; Annual Roll-Forward</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Export your CPA Summary PDF and Shadow Return workbook before tax meetings, then roll your horizon forward each spring once your return is filed.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Client Onboarding & Intake Form -->
+    <section id="intake-form" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 sm:pb-20 no-print">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- Form Header -->
+        <div class="bg-slate-900 px-6 sm:px-8 py-6 text-white">
+          <p class="text-xs font-semibold uppercase tracking-wider text-teal-300">Client Intake &amp; Setup Request</p>
+          <h2 class="mt-1 text-xl sm:text-2xl font-bold">Request Your Baseline Setup Session</h2>
+          <p class="mt-1.5 text-sm text-slate-300">
+            Select your package and planning priorities below. We will reply within one business day to schedule your onboarding session and share a secure document upload link.
+          </p>
+        </div>
+
+        <!-- Privacy Notice Banner -->
+        <div class="bg-amber-50 border-b border-amber-200 px-6 sm:px-8 py-3.5 flex items-start gap-3">
+          <span class="text-amber-700 font-bold text-sm mt-0.5">&#9888;</span>
+          <p class="text-xs sm:text-sm text-amber-900">
+            <strong>Privacy Guardrail:</strong> Please do not enter Social Security Numbers, EINs, account numbers, or upload tax returns on this public form. An encrypted upload folder will be shared once your session is scheduled.
+          </p>
+        </div>
+
+        <!-- Intake Form -->
+        <form id="advisory-intake-form" class="p-6 sm:p-8 space-y-8" novalidate>
+          <!-- Step 1: Contact Information -->
+          <div>
+            <h3 class="text-base font-bold text-slate-900 border-b border-slate-200 pb-2">
+              1. Contact Information
+            </h3>
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="full_name" class="block text-sm font-medium text-slate-700">
+                  Full Name <span class="text-red-600">*</span>
+                </label>
+                <input type="text" id="full_name" name="full_name" required placeholder="Jane &amp; John Doe"
+                  class="mt-1.5 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/20" />
+              </div>
+
+              <div>
+                <label for="email" class="block text-sm font-medium text-slate-700">
+                  Email Address <span class="text-red-600">*</span>
+                </label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com"
+                  class="mt-1.5 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/20" />
+              </div>
+
+              <div>
+                <label for="phone" class="block text-sm font-medium text-slate-700">
+                  Phone Number <span class="text-xs font-normal text-slate-400">(Optional)</span>
+                </label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 234-5678"
+                  class="mt-1.5 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/20" />
+              </div>
+
+              <div>
+                <label for="states" class="block text-sm font-medium text-slate-700">
+                  State of Residence &amp; Business State(s) <span class="text-red-600">*</span>
+                </label>
+                <input type="text" id="states" name="states" required placeholder="e.g., WA resident; CA / AZ S-Corp"
+                  class="mt-1.5 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/20" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Select Advisory Package -->
+          <div>
+            <h3 class="text-base font-bold text-slate-900 border-b border-slate-200 pb-2">
+              2. Select Your Advisory Package
+            </h3>
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3.5" id="tier-radio-group">
+              <!-- Radio Tier 1 -->
+              <label class="tier-radio-card cursor-pointer rounded-xl border border-slate-300 p-4 flex items-start gap-3 hover:border-teal-700 transition">
+                <input type="radio" name="package_tier" value="tier1" class="mt-1 text-teal-700 focus:ring-teal-700" />
+                <div>
+                  <span class="block text-sm font-bold text-slate-900">Tier 1: Household 1040 &amp; Retirement</span>
+                  <span class="block text-xs text-slate-600 mt-0.5">$195 one-time setup + $290/yr (or $29/mo)</span>
+                </div>
+              </label>
+
+              <!-- Radio Tier 2 (Default Selected) -->
+              <label class="tier-radio-card cursor-pointer rounded-xl border-2 border-teal-700 bg-teal-50/40 p-4 flex items-start gap-3 transition">
+                <input type="radio" name="package_tier" value="tier2" checked class="mt-1 text-teal-700 focus:ring-teal-700" />
+                <div>
+                  <span class="block text-sm font-bold text-slate-900">Tier 2: S-Corp &amp; Pass-Through Owner</span>
+                  <span class="block text-xs text-slate-600 mt-0.5">$450 one-time setup + $590/yr (or $59/mo)</span>
+                </div>
+              </label>
+
+              <!-- Radio Tier 3 -->
+              <label class="tier-radio-card cursor-pointer rounded-xl border border-slate-300 p-4 flex items-start gap-3 hover:border-teal-700 transition">
+                <input type="radio" name="package_tier" value="tier3" class="mt-1 text-teal-700 focus:ring-teal-700" />
+                <div>
+                  <span class="block text-sm font-bold text-slate-900">Tier 3: Defined Benefit &amp; Complex Exit</span>
+                  <span class="block text-xs text-slate-600 mt-0.5">$675 one-time setup + $790/yr (or $79/mo)</span>
+                </div>
+              </label>
+
+              <!-- Radio Scope Check -->
+              <label class="tier-radio-card cursor-pointer rounded-xl border border-slate-300 p-4 flex items-start gap-3 hover:border-teal-700 transition">
+                <input type="radio" name="package_tier" value="scope" class="mt-1 text-teal-700 focus:ring-teal-700" />
+                <div>
+                  <span class="block text-sm font-bold text-slate-900">Not Sure Yet — 15-Min Scope Check</span>
+                  <span class="block text-xs text-slate-600 mt-0.5">Complimentary fit review before choosing a tier</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 3: Billing & Planning Scope -->
+          <div>
+            <h3 class="text-base font-bold text-slate-900 border-b border-slate-200 pb-2">
+              3. Billing Preference &amp; Planning Priorities
+            </h3>
+
+            <!-- Billing Preference -->
+            <div class="mt-4">
+              <label class="block text-sm font-medium text-slate-700 mb-2">Preferred Ongoing Billing</label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <label class="cursor-pointer rounded-xl border border-slate-300 px-3.5 py-2.5 flex items-center gap-2.5 text-sm hover:border-teal-700">
+                  <input type="radio" name="billing_cycle" value="annual" checked class="text-teal-700 focus:ring-teal-700" />
+                  <span><strong>Annual</strong> <span class="text-xs text-teal-700 font-medium">(2 mos free)</span></span>
+                </label>
+                <label class="cursor-pointer rounded-xl border border-slate-300 px-3.5 py-2.5 flex items-center gap-2.5 text-sm hover:border-teal-700">
+                  <input type="radio" name="billing_cycle" value="monthly" class="text-teal-700 focus:ring-teal-700" />
+                  <span><strong>Monthly</strong></span>
+                </label>
+                <label class="cursor-pointer rounded-xl border border-slate-300 px-3.5 py-2.5 flex items-center gap-2.5 text-sm hover:border-teal-700">
+                  <input type="radio" name="billing_cycle" value="setup_only" class="text-teal-700 focus:ring-teal-700" />
+                  <span><strong>Setup Session First</strong></span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Modeling Priorities -->
+            <div class="mt-5">
+              <span class="block text-sm font-medium text-slate-700 mb-2">What would you like to model first?</span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" name="priorities" value="Multi-year federal & state tax bracket projections" class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+                  <span>Multi-year federal &amp; state tax bracket projections</span>
+                </label>
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" name="priorities" value="S-Corp reasonable compensation (W-2 vs. K-1 split) & QBI" class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+                  <span>S-Corp reasonable compensation (W-2 vs. K-1 split) &amp; QBI</span>
+                </label>
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" name="priorities" value="Shareholder stock basis (Form 7203) & multi-state apportionment" class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+                  <span>Shareholder stock basis (Form 7203) &amp; multi-state apportionment</span>
+                </label>
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" name="priorities" value="Social Security claiming / suspension timing & Medicare IRMAA cliffs" class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+                  <span>Social Security claiming / suspension timing &amp; Medicare IRMAA cliffs</span>
+                </label>
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" name="priorities" value="Roth conversion headroom" class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+                  <span>Roth conversion headroom</span>
+                </label>
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" name="priorities" value="401(k) / Defined Benefit Plan funding or wind-down" class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+                  <span>401(k) / Defined Benefit Plan funding or wind-down</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Context / Goals -->
+            <div class="mt-5">
+              <label for="goals" class="block text-sm font-medium text-slate-700">
+                Brief Context or Goals <span class="text-xs font-normal text-slate-400">(Optional)</span>
+              </label>
+              <textarea id="goals" name="goals" rows="3" placeholder="Share your timeline, upcoming retirement or business transitions, or what you want prepared before meeting with your CPA..."
+                class="mt-1.5 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/20"></textarea>
+            </div>
+          </div>
+
+          <!-- Live Engagement Summary Box -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-3 border-b border-slate-200">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Selected Engagement Summary</span>
+              <span id="summary-tier-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-100 text-teal-900 self-start">
+                Tier 2: S-Corp &amp; Pass-Through Owner
+              </span>
+            </div>
+            <div class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+              <div>
+                <span class="block text-xs text-slate-500">One-Time Onboarding &amp; Setup</span>
+                <span id="summary-setup-fee" class="text-lg font-bold text-slate-900">$450</span>
+                <span id="summary-setup-hours" class="block text-xs text-slate-500">Includes 3.0 hrs prep &amp; walkthrough</span>
+              </div>
+              <div>
+                <span class="block text-xs text-slate-500">Ongoing Planner Access</span>
+                <span id="summary-ongoing-fee" class="text-lg font-bold text-slate-900">$590 / yr</span>
+                <span id="summary-ongoing-note" class="block text-xs text-teal-700">Annual plan (2 months free)</span>
+              </div>
+              <div>
+                <span class="block text-xs text-slate-500">Estimated Initial Commitment</span>
+                <span id="summary-initial-total" class="text-lg font-bold text-teal-800">$1,040</span>
+                <span class="block text-xs text-slate-500">Invoiced only after scope confirmation</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Scope & Advisory Notice Acknowledgment -->
+          <div class="space-y-4">
+            <label class="flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" id="scope_ack" name="scope_ack" required class="mt-1 rounded text-teal-700 focus:ring-teal-700" />
+              <span class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                I understand <strong>Operating Support Services, LLC</strong> provides financial analytics, scenario modeling, and pre-CPA planning organization, and does not prepare or file tax returns or provide legal or actuarial opinions. <span class="text-red-600">*</span>
+              </span>
+            </label>
+
+            <!-- Inline Validation Error Box -->
+            <div id="form-error-box" class="hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-800"></div>
+
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <button type="submit" id="submit-btn" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-semibold text-sm sm:text-base transition shadow-sm">
+                Request Onboarding &amp; Baseline Setup
+              </button>
+              <span class="text-xs text-slate-500">
+                No payment is collected on this form.
+              </span>
+            </div>
+          </div>
+        </form>
+
+        <!-- Confirmation Panel (Shown on Submit) -->
+        <div id="form-confirmation" class="hidden p-6 sm:p-8 bg-teal-50/50 border-t border-teal-200">
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-teal-700 text-white flex items-center justify-center font-bold shrink-0">
+              &#10003;
+            </div>
+            <div class="flex-1">
+              <h3 class="text-lg font-bold text-slate-900" id="confirm-heading">Onboarding Request Prepared</h3>
+              <p class="mt-1 text-sm text-slate-700" id="confirm-subtext">
+                Thank you. Your advisory intake summary is ready below.
+              </p>
+
+              <pre id="confirm-summary-text" class="mt-4 p-4 rounded-xl bg-white border border-slate-200 text-xs text-slate-800 whitespace-pre-wrap font-mono"></pre>
+
+              <div class="mt-4 flex flex-wrap items-center gap-3">
+                <a id="confirm-mailto-link" href="mailto:bill@ossadvisorygroup.com" class="inline-flex items-center px-4 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-semibold transition">
+                  Open in Email App (bill@ossadvisorygroup.com)
+                </a>
+                <button type="button" id="copy-summary-btn" class="inline-flex items-center px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-medium transition">
+                  Copy Request Summary
+                </button>
+                <button type="button" id="reset-form-btn" class="text-xs sm:text-sm text-slate-600 hover:text-slate-900 underline ml-auto">
+                  Edit Request
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-4">
+      <div class="text-xs leading-relaxed text-slate-300 bg-slate-800/70 border border-slate-700/80 rounded-xl p-4">
+        <strong class="text-white">Scope &amp; Advisory Notice:</strong> Operating Support Services, LLC provides financial analytics, scenario modeling, and pre-CPA planning organization. We do not prepare or file federal or state tax returns, provide legal or actuarial certifications, or render formal tax opinions. All projections and exported workbooks are decision-support tools designed to complement—and streamline—your work with your CPA, actuary, and wealth advisor.
+      </div>
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-400 pt-2">
+        <span>&copy; <span id="footer-year">2026</span> Operating Support Services, LLC. All rights reserved.</span>
+        <span>William McDermott, Principal Advisor &bull; <a href="mailto:bill@ossadvisorygroup.com" class="text-teal-300 hover:underline">bill@ossadvisorygroup.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * Optional Form Endpoint (e.g., Formspree, Web3Forms, or Cloudflare Pages Function).
+     * Leave as '' to automatically launch a pre-filled email to bill@ossadvisorygroup.com
+     * alongside a copyable confirmation card—so the page works immediately with zero backend setup.
+     */
+    const FORM_ENDPOINT = '';
+
+    const TIER_DATA = {
+      tier1: {
+        name: 'Tier 1: Household 1040 & Retirement',
+        setupFee: 195,
+        setupNote: 'Includes 1.5 hrs prep & walkthrough',
+        annualFee: 290,
+        monthlyFee: 29
+      },
+      tier2: {
+        name: 'Tier 2: S-Corp & Pass-Through Owner',
+        setupFee: 450,
+        setupNote: 'Includes 3.0 hrs prep & walkthrough',
+        annualFee: 590,
+        monthlyFee: 59
+      },
+      tier3: {
+        name: 'Tier 3: Defined Benefit & Complex Exit',
+        setupFee: 675,
+        setupNote: 'Includes 4.5 hrs prep & walkthrough',
+        annualFee: 790,
+        monthlyFee: 79
+      },
+      scope: {
+        name: '15-Minute Scope Check (Complimentary)',
+        setupFee: 0,
+        setupNote: 'Fit & complexity review prior to onboarding',
+        annualFee: 0,
+        monthlyFee: 0
+      }
+    };
+
+    let currentPricingDisplay = 'annual';
+
+    // Update top pricing cards when toggling Annual vs. Monthly
+    function updatePricingCards(mode) {
+      currentPricingDisplay = mode;
+      const btnAnnual = document.getElementById('btn-billing-annual');
+      const btnMonthly = document.getElementById('btn-billing-monthly');
+
+      if (mode === 'annual') {
+        btnAnnual.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-slate-900 text-white shadow-sm transition';
+        btnMonthly.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:text-slate-900 transition';
+      } else {
+        btnMonthly.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-slate-900 text-white shadow-sm transition';
+        btnAnnual.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:text-slate-900 transition';
+      }
+
+      document.querySelectorAll('[data-price-tier]').forEach((el) => {
+        const key = el.getAttribute('data-price-tier');
+        const info = TIER_DATA[key];
+        if (!info) return;
+        if (mode === 'annual') {
+          el.innerHTML = `+ $${info.annualFee} / yr <span class="text-xs font-normal text-slate-500">(or $${info.monthlyFee}/mo)</span>`;
+        } else {
+          el.innerHTML = `+ $${info.monthlyFee} / mo <span class="text-xs font-normal text-slate-500">(or $${info.annualFee}/yr)</span>`;
+        }
+      });
+
+      // Sync form billing radio if user toggled top pricing switch
+      const billingRadio = document.querySelector(`input[name="billing_cycle"][value="${mode}"]`);
+      if (billingRadio) {
+        billingRadio.checked = true;
+      }
+      refreshFormSummary();
+    }
+
+    // Highlight selected radio card and update live engagement summary box
+    function refreshFormSummary() {
+      const selectedTierEl = document.querySelector('input[name="package_tier"]:checked');
+      const selectedBillingEl = document.querySelector('input[name="billing_cycle"]:checked');
+      const tierKey = selectedTierEl ? selectedTierEl.value : 'tier2';
+      const billingKey = selectedBillingEl ? selectedBillingEl.value : 'annual';
+      const info = TIER_DATA[tierKey] || TIER_DATA.tier2;
+
+      // Update radio card border styling
+      document.querySelectorAll('.tier-radio-card').forEach((card) => {
+        const input = card.querySelector('input[name="package_tier"]');
+        if (input && input.checked) {
+          card.classList.remove('border', 'border-slate-300');
+          card.classList.add('border-2', 'border-teal-700', 'bg-teal-50/40');
+        } else {
+          card.classList.remove('border-2', 'border-teal-700', 'bg-teal-50/40');
+          card.classList.add('border', 'border-slate-300');
+        }
+      });
+
+      document.getElementById('summary-tier-badge').textContent = info.name;
+      document.getElementById('summary-setup-fee').textContent = info.setupFee === 0 ? '$0' : `$${info.setupFee}`;
+      document.getElementById('summary-setup-hours').textContent = info.setupNote;
+
+      let ongoingLabel = '$0';
+      let ongoingSub = 'No ongoing plan selected';
+      let initialTotal = info.setupFee;
+
+      if (tierKey === 'scope') {
+        ongoingLabel = 'TBD';
+        ongoingSub = 'Determined after 15-min call';
+        initialTotal = 0;
+      } else if (billingKey === 'annual') {
+        ongoingLabel = `$${info.annualFee} / yr`;
+        ongoingSub = 'Annual plan (2 months free)';
+        initialTotal = info.setupFee + info.annualFee;
+      } else if (billingKey === 'monthly') {
+        ongoingLabel = `$${info.monthlyFee} / mo`;
+        ongoingSub = 'Billed monthly after setup';
+        initialTotal = info.setupFee + info.monthlyFee;
+      } else {
+        ongoingLabel = 'Setup Only';
+        ongoingSub = 'Add ongoing plan anytime';
+        initialTotal = info.setupFee;
+      }
+
+      document.getElementById('summary-ongoing-fee').textContent = ongoingLabel;
+      document.getElementById('summary-ongoing-note').textContent = ongoingSub;
+      document.getElementById('summary-initial-total').textContent = `$${initialTotal.toLocaleString()}`;
+    }
+
+    // Wire up billing buttons
+    document.getElementById('btn-billing-annual').addEventListener('click', () => updatePricingCards('annual'));
+    document.getElementById('btn-billing-monthly').addEventListener('click', () => updatePricingCards('monthly'));
+
+    // Wire up "Select Tier" buttons on pricing cards
+    document.querySelectorAll('[data-select-tier]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const tierKey = btn.getAttribute('data-select-tier');
+        const radio = document.querySelector(`input[name="package_tier"][value="${tierKey}"]`);
+        if (radio) {
+          radio.checked = true;
+          refreshFormSummary();
+        }
+        const formSection = document.getElementById('intake-form');
+        if (formSection) {
+          formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Listen to radio changes inside form
+    document.querySelectorAll('input[name="package_tier"], input[name="billing_cycle"]').forEach((input) => {
+      input.addEventListener('change', refreshFormSummary);
+    });
+
+    // Form submission handler (supports JSON POST endpoint or immediate mailto + copy fallback)
+    const form = document.getElementById('advisory-intake-form');
+    const errorBox = document.getElementById('form-error-box');
+    const confirmationPanel = document.getElementById('form-confirmation');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errorBox.classList.add('hidden');
+      errorBox.textContent = '';
+
+      const fullName = document.getElementById('full_name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const states = document.getElementById('states').value.trim();
+      const scopeAck = document.getElementById('scope_ack').checked;
+
+      if (!fullName || !email || !states) {
+        errorBox.textContent = 'Please fill in your Full Name, Email Address, and State(s) of Residence / Business.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+      if (!scopeAck) {
+        errorBox.textContent = 'Please check the Scope & Advisory Notice acknowledgment box before submitting.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      const tierKey = document.querySelector('input[name="package_tier"]:checked').value;
+      const billingKey = document.querySelector('input[name="billing_cycle"]:checked').value;
+      const info = TIER_DATA[tierKey] || TIER_DATA.tier2;
+      const priorities = Array.from(document.querySelectorAll('input[name="priorities"]:checked')).map((cb) => cb.value);
+      const goals = document.getElementById('goals').value.trim();
+
+      const summaryLines = [
+        `Advisory Onboarding Request — Operating Support Services, LLC`,
+        `------------------------------------------------------------`,
+        `Name: ${fullName}`,
+        `Email: ${email}`,
+        `Phone: ${phone || 'Not provided'}`,
+        `State(s): ${states}`,
+        `Selected Package: ${info.name}`,
+        `Setup Fee: $${info.setupFee} (${info.setupNote})`,
+        `Billing Preference: ${billingKey === 'annual' ? 'Annual (2 months free)' : billingKey === 'monthly' ? 'Monthly' : 'Setup Session Only First'}`,
+        `Modeling Priorities: ${priorities.length ? priorities.join('; ') : 'General seven-year baseline review'}`,
+        `Notes / Goals: ${goals || 'None provided'}`,
+        `Scope Acknowledged: Yes`
+      ];
+      const summaryText = summaryLines.join('\n');
+
+      const subject = encodeURIComponent(`Tax Planner Onboarding Request: ${fullName} (${info.name})`);
+      const body = encodeURIComponent(summaryText);
+      const mailtoHref = `mailto:bill@ossadvisorygroup.com?subject=${subject}&body=${body}`;
+
+      document.getElementById('confirm-summary-text').textContent = summaryText;
+      document.getElementById('confirm-mailto-link').href = mailtoHref;
+
+      if (FORM_ENDPOINT) {
+        const submitBtn = document.getElementById('submit-btn');
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting Request...';
+        try {
+          const resp = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              full_name: fullName,
+              email,
+              phone,
+              states,
+              package_tier: info.name,
+              billing_cycle: billingKey,
+              priorities,
+              goals,
+              scope_acknowledged: true
+            })
+          });
+          if (!resp.ok) throw new Error('Endpoint returned non-200 status');
+          document.getElementById('confirm-heading').textContent = 'Onboarding Request Received';
+          document.getElementById('confirm-subtext').textContent =
+            'Thank you! William McDermott will review your intake details and follow up at ' + email + ' within one business day.';
+        } catch (err) {
+          document.getElementById('confirm-heading').textContent = 'Complete Your Request via Email';
+          document.getElementById('confirm-subtext').textContent =
+            'Click below to send your pre-filled intake summary directly to bill@ossadvisorygroup.com.';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Request Onboarding & Baseline Setup';
+        }
+      } else {
+        document.getElementById('confirm-heading').textContent = 'Ready to Send — Click Below to Complete';
+        document.getElementById('confirm-subtext').textContent =
+          'Your intake summary is formatted below. Click "Open in Email App" to send it directly to bill@ossadvisorygroup.com (or copy and paste it into any email).';
+        window.location.href = mailtoHref;
+      }
+
+      form.classList.add('hidden');
+      confirmationPanel.classList.remove('hidden');
+      confirmationPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    // Copy summary helper using execCommand fallback for iframe compatibility
+    document.getElementById('copy-summary-btn').addEventListener('click', () => {
+      const text = document.getElementById('confirm-summary-text').textContent;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+      const btn = document.getElementById('copy-summary-btn');
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = 'Copy Request Summary'; }, 2000);
+    });
+
+    document.getElementById('reset-form-btn').addEventListener('click', () => {
+      confirmationPanel.classList.add('hidden');
+      form.classList.remove('hidden');
+    });
+
+    // Set current year and initialize summary state
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+    refreshFormSummary();
+  </script>
+</body>
+</html>
