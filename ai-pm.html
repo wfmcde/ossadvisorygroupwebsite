@@ -67,6 +67,15 @@
         </div>
       </a>
 
+      <button type="button" id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-600 transition-colors cursor-pointer">
+        <svg id="mobileMenuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+        <svg id="mobileMenuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </button>
+
       <nav class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-medium text-slate-600">
         <a href="/index.html" class="hover:text-slate-900 transition-colors">Home</a>
         <a href="#whats-inside" class="hover:text-slate-900 transition-colors">What&rsquo;s Inside</a>
@@ -78,6 +87,43 @@
         </button>
       </nav>
     </div>
+
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col space-y-1 text-sm font-medium text-slate-700" aria-label="Mobile navigation">
+        <a href="/index.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">Home</a>
+        <a href="/advisory.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">Tax Planner</a>
+        <a href="/ai-governance.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">AI Governance</a>
+        <a href="/ai-fpa.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">AI for FP&amp;A</a>
+        <a href="/ai-pm.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg bg-emerald-50 text-emerald-800 font-semibold transition-colors">AI for PM</a>
+        <div class="my-1.5 border-t border-slate-100"></div>
+        <a href="#whats-inside" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">What&rsquo;s Inside</a>
+        <a href="#entry-points" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">Entry Points</a>
+        <a href="#companion-brief" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">Executive Brief</a>
+        <a href="#faq" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-lg hover:bg-slate-50 hover:text-slate-900 transition-colors">FAQ</a>
+        <div class="pt-3">
+          <button type="button" onclick="toggleMobileMenu(false); openContactModal('AI for Project Management Advisory Inquiry', 'bill@ossadvisorygroup.com', event)" class="w-full bg-slate-900 hover:bg-emerald-600 text-white px-4 py-2.5 rounded-lg font-medium transition-colors cursor-pointer">
+            Schedule Consultation
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <script>
+      function toggleMobileMenu(forceOpen) {
+        const menu = document.getElementById('mobileMenu');
+        const btn = document.getElementById('mobileMenuBtn');
+        const iconOpen = document.getElementById('mobileMenuIconOpen');
+        const iconClose = document.getElementById('mobileMenuIconClose');
+        if (!menu || !btn) return;
+        const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : menu.classList.contains('hidden');
+        menu.classList.toggle('hidden', !shouldOpen);
+        btn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
+        if (iconOpen && iconClose) {
+          iconOpen.classList.toggle('hidden', shouldOpen);
+          iconClose.classList.toggle('hidden', !shouldOpen);
+        }
+      }
+    </script>
   </header>
 
   <!-- Hero & "What's Inside" Box -->
